@@ -1,6 +1,6 @@
 # Propagation of Fuel-Cost Increases through Philippine Industries: A Structured Matrix Sensitivity Analysis
 
-AI 211 Computational Linear Algebra for AI, group project. This folder holds everything: the PSA data, the code, every result table, the slides, the paper and three guides.
+AI 211 Computational Linear Algebra for AI, group project. This repository holds the PSA data, the code, every result table, the figures and three guides.
 
 Slides in Canva: https://canva.link/9q2lcrms6kt54x1
 
@@ -17,8 +17,6 @@ Start with the three guides in `guides/`: the project pipeline (how the work flo
 | `tables/` | Result tables T1–T8 (CSV), the source of every number in the slides and paper. |
 | `figures/` | Figures 1–4 of the paper (PNG, 400 dpi). |
 | `analysis_notebook.ipynb` | Record of the original analysis session, including the code that drew figures 1–4. |
-| `slides/` | 18-slide deck (editable PowerPoint, speaker notes on every slide), a PDF copy, and `build_deck.py`, the python-pptx script that builds the deck. |
-| `paper/` | `paper_preview.pdf` (reading copy), `latex/` (the LaTeX source: main.tex, refs.bib, figures, tables) and `AI211_Overleaf_Project.zip` (the same source, ready to upload to Overleaf: New Project, Upload Project; uses the LNCS class and splncs04 style). |
 | `guides/` | Project pipeline, study guide and slide guide (PDF copies of the three tabs of the shared Claude doc). |
 
 ## Reproduce

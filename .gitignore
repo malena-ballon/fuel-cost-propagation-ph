@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+my_outputs/
+outputs/
+.DS_Store
+Thumbs.db

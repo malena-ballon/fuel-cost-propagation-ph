@@ -1,0 +1,21 @@
+block,coefficient,elasticity,value
+fuel row,fuel -> Air transport,0.18161185989429832,0.22694339825898202
+fuel row,fuel -> Land transport,0.17781970444840323,0.16248534760202518
+fuel row,fuel -> Electricity,0.1468671313966732,0.1697471510675568
+fuel row,fuel -> Food products,0.12159109908379187,0.01428511186286706
+B,Food products -> Food products,0.05474845560968832,0.18840662895294774
+fuel row,"fuel -> Retail trade, except of motor vehicles a",0.04709313201044855,0.009730098648326213
+fuel row,fuel -> Fishing and aquaculture,0.029670297582858392,0.03107022313307695
+B,Electricity -> Food products,0.025877320482265515,0.017031091430741552
+fuel row,fuel -> Water transport,0.022237287214710324,0.16516362086814068
+fuel row,fuel -> Chemical and chemical products,0.021992428939044854,0.019697810526955677
+fuel row,fuel -> Other non-metallic mineral products,0.019327644534974976,0.20848094091694044
+fuel row,"fuel -> Wholesale trade, except of motor vehicle",0.016869544164081096,0.01697593611574422
+B,Land transport -> Land transport,0.015895727164317235,0.0774610265025323
+B,"Wholesale trade, except of mot -> Food products",0.01355627771126676,0.045677739568182406
+B,Chemical and chemical products -> Chemical and chemical products,0.013456247919424378,0.29690463010889667
+B,Air transport -> Air transport,0.013046875263900474,0.060505651583330856
+B,Food products -> Fishing and aquaculture,0.012659552101584122,0.38831418493678627
+B,"Retail trade, except of motor  -> Retail trade, except of motor ",0.01248286407273982,0.12607096869082984
+B,Land transport -> Food products,0.01205992859722892,0.007556055273568124
+B,"Retail trade, except of motor  -> Food products",0.01140825628333576,0.0655152360730367
